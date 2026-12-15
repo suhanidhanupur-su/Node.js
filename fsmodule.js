@@ -6,7 +6,6 @@
 
 // console.log("Finished reading file")
 
-
 // const fs = require('fs');
 //  fs.readFile('file.txt','utf-8',(err, data)=>{
 //      console.log(err,data)
